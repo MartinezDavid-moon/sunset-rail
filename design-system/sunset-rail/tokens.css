@@ -1,0 +1,53 @@
+/* Sunset Rail — Design System Tokens (ui-ux-pro-max) */
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Orbitron:wght@700;900&display=swap');
+
+:root {
+  /* Core Palette */
+  --bg-void: #0f0f23;
+  --bg-indigo: #1e1b4b;
+  --bg-surface: rgba(18, 16, 40, 0.86);
+  --bg-surface-strong: #161432;
+  --bg-scrim: rgba(10, 8, 26, 0.72);
+
+  /* Neon Accents */
+  --neon-magenta: #ff2d95;
+  --neon-cyan: #00f0ff;
+  --sunset-gold: #ffd166;
+  --sunset-amber: #ff9e2c;
+  --sunset-violet: #7c3aed;
+  --signal-green: #a6ff00;
+  --danger-rose: #f43f5e;
+
+  /* Text */
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+
+  /* Borders & Glows */
+  --border-neon: rgba(0, 240, 255, 0.38);
+  --border-magenta: rgba(255, 45, 149, 0.6);
+  --border-gold: rgba(255, 209, 102, 0.65);
+  --glow-cyan: 0 0 12px rgba(0, 240, 255, 0.45);
+  --glow-magenta: 0 0 16px rgba(255, 45, 149, 0.55);
+  --glow-gold: 0 0 14px rgba(255, 209, 102, 0.5);
+
+  /* Typography */
+  --font-display: 'Orbitron', system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'PingFang SC', 'Microsoft YaHei', monospace;
+
+  /* Geometry (Street-Cyber Chamfer) */
+  --chamfer-sm: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+  --chamfer-md: polygon(14px 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%, 0 14px);
+  --chamfer-lg: polygon(20px 0, 100% 0, 100% calc(100% - 20px), calc(100% - 20px) 100%, 0 100%, 0 20px);
+
+  /* Timing */
+  --ease-snappy: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 140ms;
+  --duration-mid: 240ms;
+
+  /* Z-Layers */
+  --z-canvas: 0;
+  --z-scanlines: 5;
+  --z-hud: 10;
+  --z-modal: 20;
+}
